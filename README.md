@@ -12,7 +12,7 @@ Lo desarrollamos en equipo para la materia de Programación Orientada a Objetos 
  
 | Nombre | Rol |
 | --- | --- |
-| Rubén Carlos Martínez Martínez | Integrante |
+| Rubén Carlos Martínez Martínez | Líder del equipo |
 | René Olivares Pérez | Integrante |
 | Marlen Citlali Medina Ávila | Integrante |
 | Rubí Marisol López Soto | Integrante |
